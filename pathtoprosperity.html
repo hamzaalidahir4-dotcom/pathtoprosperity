@@ -1,0 +1,534 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Path to Prosperity CBO | Transforming Lives in Kenya</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,900;1,400;1,700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box;}
+:root{
+  --navy:#1a5c2e;
+  --navy2:#0d3d1c;
+  --navy3:#0f3d1e;
+  --blue:#2d8a4e;
+  --sky:#4ab870;
+  --sky2:#5ccc7e;
+  --light-blue:#e8f7ed;
+  --pale-blue:#f0faf3;
+  --border-blue:#b8e0c4;
+  --text-dark:#0a1f0e;
+  --text-mid:#3d6048;
+  --text-muted:#4a7a58;
+  --white:#ffffff;
+}
+html{scroll-behavior:smooth;}
+body{font-family:'Inter',sans-serif;background:var(--pale-blue);color:var(--text-dark);overflow-x:hidden;}
+
+/* ALERT */
+.alert{background:#e8f7ed;border-bottom:1px solid #b8dfc4;text-align:center;padding:.55rem 1rem;font-size:.8rem;color:var(--navy);font-weight:500;}
+.alert a{color:var(--navy);text-decoration:underline;}
+
+/* NAV */
+nav{background:var(--navy);position:sticky;top:0;z-index:500;border-bottom:3px solid var(--sky);}
+.nav-inner{max-width:1280px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;padding:.85rem 2rem;gap:1.5rem;}
+.nav-logo{display:flex;align-items:center;gap:.8rem;text-decoration:none;}
+.nav-badge{width:44px;height:44px;border-radius:10px;background:var(--sky);display:flex;align-items:center;justify-content:center;font-size:1.3rem;}
+.nav-words{display:flex;flex-direction:column;line-height:1.2;}
+.nav-tag{font-size:.6rem;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:#a0d4b0;}
+.nav-name{font-family:'Playfair Display',serif;font-size:1.1rem;font-weight:700;color:#fff;}
+.nav-links{display:flex;gap:0;list-style:none;}
+.nav-links a{display:block;padding:.5rem 1rem;color:rgba(255,255,255,.7);text-decoration:none;font-size:.78rem;font-weight:500;letter-spacing:.06em;text-transform:uppercase;transition:color .2s;border-bottom:3px solid transparent;margin-bottom:-3px;}
+.nav-links a:hover{color:#fff;border-bottom-color:#90d4a8;}
+.nav-donate{background:var(--sky);color:#fff;padding:.55rem 1.5rem;border-radius:4px;font-size:.78rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;text-decoration:none;flex-shrink:0;transition:background .2s,transform .15s;}
+.nav-donate:hover{background:var(--sky2);transform:translateY(-1px);}
+
+/* HERO */
+.hero{min-height:92vh;display:flex;align-items:flex-end;position:relative;overflow:hidden;background:linear-gradient(135deg,var(--navy) 0%,var(--blue) 60%,#2d9e55 100%);}
+.hero-ring{position:absolute;border-radius:50%;border:1px solid rgba(255,255,255,.07);}
+.hero-ring1{width:600px;height:600px;top:-150px;right:-120px;}
+.hero-ring2{width:400px;height:400px;bottom:-100px;left:-80px;}
+.hero-ring3{width:250px;height:250px;top:25%;left:55%;}
+.hero-glow{position:absolute;top:10%;right:5%;width:450px;height:450px;border-radius:50%;background:radial-gradient(circle,rgba(74,184,112,.2) 0%,transparent 70%);animation:breathe 6s ease-in-out infinite;}
+@keyframes breathe{0%,100%{transform:scale(1);}50%{transform:scale(1.12);}}
+.hero-content{position:relative;z-index:2;max-width:1280px;margin:0 auto;width:100%;padding:5rem 2rem 6rem;}
+.hero-badge{display:inline-flex;align-items:center;gap:.6rem;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);border-radius:50px;padding:.38rem 1.1rem;font-size:.72rem;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:#a0e0b8;margin-bottom:1.8rem;}
+.badge-dot{width:7px;height:7px;background:#70e080;border-radius:50%;animation:blink 2.5s infinite;}
+@keyframes blink{0%,100%{opacity:1;transform:scale(1);}50%{opacity:.3;transform:scale(.7);}}
+.hero h1{font-family:'Playfair Display',serif;font-size:clamp(2.8rem,6vw,5.8rem);font-weight:900;line-height:1.08;color:#fff;max-width:780px;margin-bottom:1.5rem;letter-spacing:-.02em;}
+.hero h1 em{font-style:italic;font-weight:700;color:#90e0b0;}
+.hero-rule{width:70px;height:3px;background:linear-gradient(90deg,var(--sky),#90e0b0);margin:1.5rem 0;border-radius:2px;}
+.hero-sub{font-size:1.1rem;color:rgba(255,255,255,.72);max-width:560px;line-height:1.8;font-weight:300;margin-bottom:2.8rem;}
+.hero-btns{display:flex;gap:1rem;flex-wrap:wrap;}
+.btn-white{background:#fff;color:var(--navy);padding:.85rem 2.4rem;border-radius:4px;text-decoration:none;font-size:.84rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;box-shadow:0 6px 24px rgba(255,255,255,.2);transition:background .2s,transform .2s;}
+.btn-white:hover{background:#e8f7ed;transform:translateY(-2px);}
+.btn-ghost{background:transparent;color:#fff;padding:.85rem 2.4rem;border-radius:4px;border:2px solid rgba(255,255,255,.35);text-decoration:none;font-size:.84rem;font-weight:500;letter-spacing:.1em;text-transform:uppercase;transition:border-color .2s,background .2s;}
+.btn-ghost:hover{border-color:#fff;background:rgba(255,255,255,.1);}
+.hero-pills{display:flex;flex-wrap:wrap;gap:.65rem;margin-top:4rem;padding-top:3rem;border-top:1px solid rgba(255,255,255,.1);}
+.hpill{display:flex;align-items:center;gap:.45rem;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:50px;padding:.38rem 1rem;font-size:.76rem;font-weight:500;letter-spacing:.05em;color:rgba(255,255,255,.82);transition:background .2s;}
+.hpill:hover{background:rgba(74,184,112,.2);}
+
+/* IMPACT STRIP */
+.impact-strip{background:#fff;border-top:2px solid var(--sky);border-bottom:1px solid var(--border-blue);display:grid;grid-template-columns:repeat(4,1fr);}
+.imp-item{padding:2.5rem 1.5rem;text-align:center;border-right:1px solid #d4f0dc;position:relative;}
+.imp-item::after{content:'';position:absolute;bottom:0;left:50%;transform:translateX(-50%);width:0;height:3px;background:var(--sky);transition:width .4s ease;border-radius:2px;}
+.imp-item:hover::after{width:50%;}
+.imp-item:last-child{border-right:none;}
+.imp-num{font-family:'Playfair Display',serif;font-size:3rem;font-weight:900;color:var(--navy);display:block;line-height:1;}
+.imp-label{font-size:.72rem;color:var(--text-muted);letter-spacing:.12em;text-transform:uppercase;font-weight:600;margin-top:.5rem;display:block;}
+
+/* VALUES */
+.values{background:var(--navy);padding:0 2rem;}
+.val-inner{max-width:1280px;margin:0 auto;display:flex;overflow-x:auto;gap:0;}
+.val{padding:1.1rem 1.8rem;white-space:nowrap;flex-shrink:0;border-right:1px solid rgba(255,255,255,.1);font-size:.7rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:#90d0a8;display:flex;align-items:center;gap:.5rem;}
+.val:last-child{border-right:none;}
+
+/* SHARED */
+section{padding:5.5rem 2rem;}
+.inner{max-width:1100px;margin:0 auto;}
+.sec-eye{display:block;font-size:.7rem;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--sky);margin-bottom:.6rem;}
+.sec-h{font-family:'Playfair Display',serif;font-size:clamp(1.9rem,3.5vw,2.9rem);font-weight:900;line-height:1.15;color:var(--text-dark);margin-bottom:1rem;}
+.sec-h em{font-style:italic;color:var(--navy);}
+.sec-lead{color:var(--text-mid);font-size:.97rem;line-height:1.8;max-width:560px;font-weight:300;}
+
+/* PROGRAMS */
+.prog-section{background:var(--pale-blue);}
+.prog-top{display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:2.8rem;flex-wrap:wrap;gap:1.5rem;}
+.prog-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem;}
+.prog-card{background:#fff;border-radius:12px;border:0.5px solid var(--border-blue);padding:2.2rem 1.8rem;position:relative;overflow:hidden;transition:transform .3s,box-shadow .3s;display:flex;flex-direction:column;box-shadow:0 2px 12px rgba(26,92,46,.05);}
+.prog-card::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--navy),var(--sky));transform:scaleX(0);transform-origin:left;transition:transform .35s;border-radius:12px 12px 0 0;}
+.prog-card:hover{transform:translateY(-5px);box-shadow:0 14px 40px rgba(26,92,46,.1);}
+.prog-card:hover::before{transform:scaleX(1);}
+.prog-num{font-family:'Playfair Display',serif;font-size:3.5rem;font-weight:900;color:rgba(74,184,112,.08);position:absolute;top:.8rem;right:1.2rem;line-height:1;user-select:none;}
+.prog-icon{width:46px;height:46px;background:var(--light-blue);border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:1.4rem;margin-bottom:1rem;flex-shrink:0;}
+.prog-title{font-family:'Playfair Display',serif;font-size:1.2rem;font-weight:700;color:var(--text-dark);margin-bottom:.65rem;}
+.prog-desc{color:var(--text-mid);font-size:.88rem;line-height:1.75;font-weight:300;flex:1;}
+.prog-link{display:inline-flex;align-items:center;gap:.4rem;margin-top:1.3rem;font-size:.74rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--navy);text-decoration:none;transition:gap .2s;}
+.prog-link:hover{gap:.7rem;}
+.prog-link::after{content:'→';}
+
+/* MISSION VISION */
+.mv-section{background:linear-gradient(135deg,var(--navy) 0%,var(--navy2) 100%);position:relative;overflow:hidden;}
+.mv-section::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 60% 60% at 10% 50%,rgba(74,184,112,.1) 0%,transparent 60%),radial-gradient(ellipse 50% 50% at 90% 50%,rgba(255,255,255,.04) 0%,transparent 60%);}
+.mv-grid{position:relative;z-index:1;display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:start;}
+.mv-text .sec-eye{color:#90d0a8;}
+.mv-text .sec-h{color:#fff;}
+.mv-text .sec-h em{color:#90e0b0;}
+.mv-text p{color:rgba(255,255,255,.62);font-size:.95rem;line-height:1.88;font-weight:300;margin-bottom:1rem;}
+.mv-btn{display:inline-block;background:#fff;color:var(--navy);padding:.72rem 1.8rem;border-radius:4px;font-size:.78rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;text-decoration:none;margin-top:1rem;transition:background .2s;}
+.mv-btn:hover{background:#e8f7ed;}
+.mv-cards{display:flex;flex-direction:column;gap:1.3rem;}
+.mv-card{background:rgba(255,255,255,.06);border:0.5px solid rgba(255,255,255,.12);border-left:3px solid var(--sky);border-radius:0 10px 10px 0;padding:2rem 1.8rem;transition:background .25s;}
+.mv-card:hover{background:rgba(255,255,255,.09);}
+.mv-eye{font-size:.65rem;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:#90e0b0;margin-bottom:.45rem;display:block;}
+.mv-card h3{font-family:'Playfair Display',serif;font-size:1.2rem;font-weight:700;font-style:italic;color:#fff;margin-bottom:.7rem;}
+.mv-card p{color:rgba(255,255,255,.6);font-size:.88rem;line-height:1.8;font-weight:300;}
+
+/* STORIES */
+.stories-section{background:#fff;}
+.stories-grid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:1.3rem;margin-top:2.5rem;}
+.story-card{background:#fff;border:0.5px solid var(--border-blue);border-radius:12px;overflow:hidden;display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s;}
+.story-card:hover{transform:translateY(-4px);box-shadow:0 12px 36px rgba(26,92,46,.1);}
+.story-thumb{width:100%;display:flex;align-items:center;justify-content:center;font-size:3rem;}
+.story-thumb.feat{height:170px;font-size:4.5rem;}
+.story-thumb.sm{height:90px;font-size:2.2rem;}
+.t1{background:linear-gradient(135deg,#1a5c2e,#2d8a4e);}
+.t2{background:linear-gradient(135deg,#2d8a4e,#4ab870);}
+.t3{background:linear-gradient(135deg,#0d3d1c,#1a5c2e);}
+.t4{background:linear-gradient(135deg,#3a8a5e,#4ab870);}
+.t5{background:linear-gradient(135deg,#1e6b38,#2d8a4e);}
+.story-body{padding:1.3rem;flex:1;display:flex;flex-direction:column;}
+.story-tag{font-size:.65rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--sky);margin-bottom:.4rem;display:block;}
+.story-title{font-size:14px;font-weight:500;color:var(--text-dark);line-height:1.4;margin-bottom:.5rem;flex:1;font-family:'Playfair Display',serif;}
+.story-card.feat .story-title{font-size:1.3rem;}
+.story-excerpt{color:var(--text-mid);font-size:.84rem;line-height:1.7;font-weight:300;margin-bottom:.8rem;}
+.story-read{font-size:.7rem;font-weight:600;color:var(--navy);letter-spacing:.08em;text-transform:uppercase;text-decoration:none;}
+.story-read:hover{text-decoration:underline;}
+
+/* GET INVOLVED */
+.gi-section{background:linear-gradient(160deg,var(--navy2) 0%,var(--navy) 100%);}
+.gi-head{text-align:center;margin-bottom:3rem;}
+.gi-head .sec-eye{color:#90e0b0;}
+.gi-head .sec-h{color:#fff;}
+.gi-head .sec-h em{color:#90e0b0;}
+.gi-head .sec-lead{color:rgba(255,255,255,.6);margin:0 auto;}
+.gi-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem;}
+.gi-card{background:rgba(255,255,255,.06);border:0.5px solid rgba(255,255,255,.12);border-radius:14px;padding:2.8rem 1.8rem;text-align:center;position:relative;overflow:hidden;transition:background .3s,transform .3s;}
+.gi-card::after{content:'';position:absolute;bottom:0;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--navy),var(--sky));opacity:0;transition:opacity .3s;}
+.gi-card:hover{background:rgba(255,255,255,.09);transform:translateY(-5px);}
+.gi-card:hover::after{opacity:1;}
+.gi-circle{width:60px;height:60px;background:rgba(74,184,112,.2);border-radius:50%;display:flex;align-items:center;justify-content:center;margin:0 auto 1.3rem;font-size:1.8rem;}
+.gi-card h3{font-family:'Playfair Display',serif;font-size:1.5rem;font-weight:700;color:#fff;margin-bottom:.7rem;}
+.gi-card p{color:rgba(255,255,255,.6);font-size:.87rem;line-height:1.8;font-weight:300;margin-bottom:1.6rem;}
+.btn-gi{display:inline-block;background:transparent;color:#90e0b0;border:1.5px solid rgba(74,184,112,.5);padding:.62rem 1.6rem;border-radius:4px;font-size:.76rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;text-decoration:none;transition:background .2s,color .2s,border-color .2s;}
+.btn-gi:hover{background:var(--sky);color:#fff;border-color:var(--sky);}
+
+/* NEWSLETTER */
+.newsletter{background:var(--sky);padding:4rem 2rem;text-align:center;}
+.newsletter h3{font-family:'Playfair Display',serif;font-size:2rem;font-weight:700;font-style:italic;color:#fff;margin-bottom:.5rem;}
+.newsletter p{color:rgba(255,255,255,.8);font-size:.95rem;margin-bottom:1.8rem;font-weight:300;}
+.nl-form{display:flex;max-width:460px;margin:0 auto;border-radius:6px;overflow:hidden;box-shadow:0 6px 24px rgba(0,0,0,.15);}
+.nl-form input{flex:1;padding:.85rem 1.2rem;background:#fff;border:none;font-size:.9rem;font-family:'Inter',sans-serif;color:var(--text-dark);outline:none;}
+.nl-form input::placeholder{color:#8ab898;}
+.nl-form button{background:var(--navy);color:#fff;border:none;padding:.85rem 1.5rem;font-size:.76rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;cursor:pointer;font-family:'Inter',sans-serif;transition:background .2s;white-space:nowrap;}
+.nl-form button:hover{background:var(--navy2);}
+
+/* IG */
+.ig-section{background:var(--pale-blue);padding:4.5rem 2rem;text-align:center;border-top:1px solid var(--border-blue);}
+.ig-section .sec-eye{text-align:center;}
+.ig-section h3{font-family:'Playfair Display',serif;font-size:2.3rem;font-weight:900;color:var(--text-dark);margin-bottom:.7rem;}
+.ig-section h3 em{font-style:italic;color:var(--navy);}
+.ig-section p{color:var(--text-mid);font-size:.97rem;font-weight:300;max-width:440px;margin:0 auto 2rem;line-height:1.75;}
+.ig-btn{display:inline-flex;align-items:center;gap:.7rem;background:linear-gradient(135deg,#2d8a4e,#1a5c2e,#0d3d1c);color:#fff;padding:.95rem 2.5rem;border-radius:50px;text-decoration:none;font-weight:600;font-size:.84rem;letter-spacing:.1em;text-transform:uppercase;box-shadow:0 8px 28px rgba(46,160,80,.28);transition:transform .2s,box-shadow .2s;}
+.ig-btn:hover{transform:translateY(-3px);box-shadow:0 14px 40px rgba(46,160,80,.4);}
+
+/* FOOTER */
+footer{background:var(--navy2);border-top:3px solid var(--sky);padding:4rem 2rem 0;}
+.footer-top{max-width:1100px;margin:0 auto;display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:3rem;padding-bottom:3rem;border-bottom:0.5px solid rgba(255,255,255,.08);}
+.footer-logo{font-family:'Playfair Display',serif;font-size:1.4rem;font-weight:700;color:#90e0b0;display:block;margin-bottom:.7rem;}
+.footer-desc{color:rgba(255,255,255,.4);font-size:.86rem;line-height:1.78;font-weight:300;}
+.foot-h{font-size:.67rem;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--sky);margin-bottom:1.1rem;display:block;}
+.foot-links{list-style:none;display:flex;flex-direction:column;gap:.55rem;}
+.foot-links a{color:rgba(255,255,255,.4);text-decoration:none;font-size:.86rem;transition:color .2s;}
+.foot-links a:hover{color:#90e0b0;}
+.footer-bottom{max-width:1100px;margin:0 auto;display:flex;justify-content:space-between;align-items:center;padding:1.8rem 0;flex-wrap:wrap;gap:1rem;font-size:.76rem;color:rgba(255,255,255,.28);}
+.footer-bottom a{color:rgba(255,255,255,.28);text-decoration:none;transition:color .2s;}
+.footer-bottom a:hover{color:#90e0b0;}
+
+/* REVEAL */
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease;}
+.reveal.visible{opacity:1;transform:translateY(0);}
+
+@media(max-width:1000px){
+  .prog-grid,.stories-grid,.gi-grid{grid-template-columns:1fr 1fr;}
+  .mv-grid{grid-template-columns:1fr;}
+  .impact-strip{grid-template-columns:repeat(2,1fr);}
+  .footer-top{grid-template-columns:1fr 1fr;}
+}
+@media(max-width:640px){
+  .prog-grid,.stories-grid,.gi-grid,.impact-strip,.footer-top{grid-template-columns:1fr;}
+  .nav-links{display:none;}
+  .hero h1{font-size:2.4rem;}
+  .hero-pills{display:none;}
+  .nl-form{flex-direction:column;}
+}
+</style>
+</head>
+<body>
+
+<div class="alert">🌿 New community outreach coming soon — <a href="#connect">Follow us on Instagram for updates →</a></div>
+
+<nav>
+  <div class="nav-inner">
+    <a href="#" class="nav-logo">
+      <div class="nav-badge">🌱</div>
+      <div class="nav-words">
+        <span class="nav-tag">CBO · Nairobi, Kenya</span>
+        <span class="nav-name">Path to Prosperity</span>
+      </div>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#programs">What We Do</a></li>
+      <li><a href="#mission">Mission</a></li>
+      <li><a href="#stories">Stories</a></li>
+      <li><a href="#involved">Get Involved</a></li>
+      <li><a href="#connect">Contact</a></li>
+    </ul>
+    <a href="#involved" class="nav-donate">Donate Now</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-ring hero-ring1"></div>
+  <div class="hero-ring hero-ring2"></div>
+  <div class="hero-ring hero-ring3"></div>
+  <div class="hero-glow"></div>
+  <div class="hero-content">
+    <div class="hero-badge"><div class="badge-dot"></div>Community Based Organisation · Kenya</div>
+    <h1>We help communities<br><em>grow, heal &amp; thrive.</em></h1>
+    <div class="hero-rule"></div>
+    <p class="hero-sub">Path to Prosperity CBO delivers education, mentorship, mental health support, and climate action to uplift vulnerable youth and communities across Kenya.</p>
+    <div class="hero-btns">
+      <a href="#involved" class="btn-white">Support Our Work</a>
+      <a href="#programs" class="btn-ghost">Our Programs</a>
+    </div>
+    <div class="hero-pills">
+      <div class="hpill">📚 Education</div>
+      <div class="hpill">🌟 Youth Empowerment</div>
+      <div class="hpill">🤝 Mentorship</div>
+      <div class="hpill">💚 Mental Health</div>
+      <div class="hpill">🏠 Orphans &amp; Needy</div>
+      <div class="hpill">🌍 Climate Action</div>
+    </div>
+  </div>
+</section>
+
+<!-- IMPACT STRIP -->
+<div class="impact-strip">
+  <div class="imp-item reveal"><span class="imp-num">500+</span><span class="imp-label">Youth Empowered</span></div>
+  <div class="imp-item reveal"><span class="imp-num">100+</span><span class="imp-label">Children Supported</span></div>
+  <div class="imp-item reveal"><span class="imp-num">6</span><span class="imp-label">Active Programs</span></div>
+  <div class="imp-item reveal"><span class="imp-num">50+</span><span class="imp-label">Volunteers &amp; Mentors</span></div>
+</div>
+
+<!-- VALUES -->
+<div class="values">
+  <div class="val-inner">
+    <div class="val">✦ Compassion</div><div class="val">✦ Empowerment</div>
+    <div class="val">✦ Integrity</div><div class="val">✦ Community First</div>
+    <div class="val">✦ Sustainability</div><div class="val">✦ Dignity</div>
+    <div class="val">✦ Resilience</div><div class="val">✦ Innovation</div>
+  </div>
+</div>
+
+<!-- PROGRAMS -->
+<section class="prog-section" id="programs">
+  <div class="inner">
+    <div class="prog-top reveal">
+      <div>
+        <span class="sec-eye">What We Do</span>
+        <h2 class="sec-h">Six Pillars of <em>Transformation</em></h2>
+        <p class="sec-lead">Every programme is rooted in real community need and designed to create lasting, measurable change in the lives of those we serve.</p>
+      </div>
+      <a href="#involved" class="btn-white" style="background:var(--navy);color:#fff;box-shadow:none;align-self:flex-end;white-space:nowrap;">Get Involved</a>
+    </div>
+    <div class="prog-grid">
+      <div class="prog-card reveal">
+        <div class="prog-num">01</div>
+        <div class="prog-icon">📚</div>
+        <div class="prog-title">Education Access</div>
+        <p class="prog-desc">Learning support, scholarships, and school materials ensuring no child is left behind due to poverty or circumstance.</p>
+        <a href="#" class="prog-link">Learn More</a>
+      </div>
+      <div class="prog-card reveal">
+        <div class="prog-num">02</div>
+        <div class="prog-icon">🌟</div>
+        <div class="prog-title">Youth Empowerment</div>
+        <p class="prog-desc">Leadership workshops and entrepreneurship training equip young people with tools to take charge of their futures.</p>
+        <a href="#" class="prog-link">Learn More</a>
+      </div>
+      <div class="prog-card reveal">
+        <div class="prog-num">03</div>
+        <div class="prog-icon">🤝</div>
+        <div class="prog-title">Mentorship</div>
+        <p class="prog-desc">Connecting youth with experienced mentors from diverse fields to help them find guidance, direction, and purpose.</p>
+        <a href="#" class="prog-link">Learn More</a>
+      </div>
+      <div class="prog-card reveal">
+        <div class="prog-num">04</div>
+        <div class="prog-icon">💚</div>
+        <div class="prog-title">Mental Health &amp; Wellness</div>
+        <p class="prog-desc">Awareness campaigns, counselling access, and safe spaces supporting emotional wellbeing of youth and families.</p>
+        <a href="#" class="prog-link">Learn More</a>
+      </div>
+      <div class="prog-card reveal">
+        <div class="prog-num">05</div>
+        <div class="prog-icon">🏠</div>
+        <div class="prog-title">Orphans &amp; Needy Support</div>
+        <p class="prog-desc">Holistic care including basic needs, educational support, and psychosocial care — no child grows up without hope.</p>
+        <a href="#" class="prog-link">Learn More</a>
+      </div>
+      <div class="prog-card reveal">
+        <div class="prog-num">06</div>
+        <div class="prog-icon">🌍</div>
+        <div class="prog-title">Climate Action</div>
+        <p class="prog-desc">Mobilising youth as environmental stewards through tree-planting, clean-ups, and climate education campaigns.</p>
+        <a href="#" class="prog-link">Learn More</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MISSION VISION -->
+<section class="mv-section" id="mission">
+  <div class="inner">
+    <div class="mv-grid">
+      <div class="mv-text reveal">
+        <span class="sec-eye" style="color:#90d0a8;">Who We Are</span>
+        <h2 class="sec-h">Driven by <em>Purpose.</em><br>Rooted in Community.</h2>
+        <p>We are a passionate group of change-makers and advocates who believe every young person deserves a fair chance — regardless of background or circumstance.</p>
+        <p>From classrooms to community centres, from wellness circles to climate campaigns, Path to Prosperity is on the ground doing the work that matters most.</p>
+        <a href="#involved" class="mv-btn">Walk This Path With Us</a>
+      </div>
+      <div class="mv-cards">
+        <div class="mv-card reveal">
+          <span class="mv-eye">🎯 Our Mission</span>
+          <h3>"Empowering every young person to reach their full potential."</h3>
+          <p>To empower youth and vulnerable communities through quality education, mentorship, mental health support, and sustainable livelihoods — creating leaders who drive lasting positive change.</p>
+        </div>
+        <div class="mv-card reveal">
+          <span class="mv-eye">🌅 Our Vision</span>
+          <h3>"A prosperous, equitable world for every community."</h3>
+          <p>A resilient society where every young person has the opportunity to unlock their full potential, live with dignity, and contribute meaningfully to a thriving world.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STORIES -->
+<section class="stories-section" id="stories">
+  <div class="inner">
+    <div class="reveal">
+      <span class="sec-eye">Stories &amp; Updates</span>
+      <h2 class="sec-h">From the <em>Field</em></h2>
+    </div>
+    <div class="stories-grid">
+      <div class="story-card feat reveal">
+        <div class="story-thumb feat t1">🧒</div>
+        <div class="story-body">
+          <span class="story-tag">✦ Youth Empowerment</span>
+          <div class="story-title">How our mentorship programme helped 50 young people discover their life purpose in 2024</div>
+          <p class="story-excerpt">When James joined at 17, he had no direction. One year later, he's running a small business and mentoring younger peers in his own community.</p>
+          <a href="#" class="story-read">Read full story →</a>
+        </div>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:1.2rem;">
+        <div class="story-card reveal">
+          <div class="story-thumb sm t2">🌱</div>
+          <div class="story-body">
+            <span class="story-tag">✦ Climate Action</span>
+            <div class="story-title">200 trees planted in a single weekend by our youth volunteers</div>
+            <a href="#" class="story-read">Read more →</a>
+          </div>
+        </div>
+        <div class="story-card reveal">
+          <div class="story-thumb sm t3">💚</div>
+          <div class="story-body">
+            <span class="story-tag">✦ Mental Health</span>
+            <div class="story-title">Wellness dialogues reach 300 community members this month</div>
+            <a href="#" class="story-read">Read more →</a>
+          </div>
+        </div>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:1.2rem;">
+        <div class="story-card reveal">
+          <div class="story-thumb sm t4">📚</div>
+          <div class="story-body">
+            <span class="story-tag">✦ Education</span>
+            <div class="story-title">20 scholarships awarded to orphans and needy students this term</div>
+            <a href="#" class="story-read">Read more →</a>
+          </div>
+        </div>
+        <div class="story-card reveal">
+          <div class="story-thumb sm t5">🏆</div>
+          <div class="story-body">
+            <span class="story-tag">✦ Milestone</span>
+            <div class="story-title">Path to Prosperity CBO marks one full year of grassroots impact</div>
+            <a href="#" class="story-read">Read more →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GET INVOLVED -->
+<section class="gi-section" id="involved">
+  <div class="inner">
+    <div class="gi-head reveal">
+      <span class="sec-eye">Join the Movement</span>
+      <h2 class="sec-h">Be Part of the <em>Change</em></h2>
+      <p class="sec-lead">Every hand that joins us strengthens our mission. Here is how you can walk this path with us.</p>
+    </div>
+    <div class="gi-grid">
+      <div class="gi-card reveal">
+        <div class="gi-circle">🙌</div>
+        <h3>Volunteer</h3>
+        <p>Give your time and skills to our programmes — from teaching to mentoring to event support. Every contribution counts.</p>
+        <a href="#" class="btn-gi">Volunteer With Us</a>
+      </div>
+      <div class="gi-card reveal">
+        <div class="gi-circle">💝</div>
+        <h3>Donate</h3>
+        <p>Your support funds education, feeds children, and powers life-changing programmes. Every contribution changes a life.</p>
+        <a href="#" class="btn-gi">Make a Donation</a>
+      </div>
+      <div class="gi-card reveal">
+        <div class="gi-circle">📢</div>
+        <h3>Amplify</h3>
+        <p>Follow us, share our story, and help amplify our message. Awareness is one of the most powerful tools for change.</p>
+        <a href="https://www.instagram.com/pathtoprosperit.y" target="_blank" class="btn-gi">Follow on Instagram</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- NEWSLETTER -->
+<div class="newsletter">
+  <h3>Stay Connected</h3>
+  <p>Get programme updates, impact stories, and event news straight to your inbox.</p>
+  <div class="nl-form">
+    <input type="email" placeholder="Enter your email address">
+    <button type="button">Subscribe</button>
+  </div>
+</div>
+
+<!-- INSTAGRAM -->
+<div class="ig-section" id="connect">
+  <span class="sec-eye">Follow Our Journey</span>
+  <h3>We're on <em>Instagram</em></h3>
+  <p>Daily stories, programme updates, and community inspiration — follow us and be part of the change.</p>
+  <a href="https://www.instagram.com/pathtoprosperit.y" target="_blank" class="ig-btn">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="white"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+    @pathtoprosperit.y
+  </a>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-top">
+    <div>
+      <span class="footer-logo">Path to Prosperity CBO</span>
+      <p class="footer-desc">A grassroots community based organisation committed to transforming lives through education, youth empowerment, mentorship, mental health support, and climate action — one community at a time.</p>
+    </div>
+    <div>
+      <span class="foot-h">Our Work</span>
+      <ul class="foot-links">
+        <li><a href="#programs">Education</a></li>
+        <li><a href="#programs">Youth Empowerment</a></li>
+        <li><a href="#programs">Mentorship</a></li>
+        <li><a href="#programs">Mental Health</a></li>
+        <li><a href="#programs">Orphans &amp; Needy</a></li>
+        <li><a href="#programs">Climate Action</a></li>
+      </ul>
+    </div>
+    <div>
+      <span class="foot-h">About</span>
+      <ul class="foot-links">
+        <li><a href="#mission">Our Mission</a></li>
+        <li><a href="#mission">Our Vision</a></li>
+        <li><a href="#stories">Stories</a></li>
+        <li><a href="#involved">Get Involved</a></li>
+      </ul>
+    </div>
+    <div>
+      <span class="foot-h">Connect</span>
+      <ul class="foot-links">
+        <li><a href="https://www.instagram.com/pathtoprosperit.y" target="_blank">Instagram</a></li>
+        <li><a href="#involved">Volunteer</a></li>
+        <li><a href="#involved">Donate</a></li>
+        <li><a href="#connect">Contact Us</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2025 Path to Prosperity CBO · All Rights Reserved</span>
+    <div style="display:flex;gap:1.5rem;">
+      <a href="#">Privacy Policy</a>
+      <a href="#">Terms of Use</a>
+      <a href="https://www.instagram.com/pathtoprosperit.y" target="_blank">@pathtoprosperit.y</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+const obs=new IntersectionObserver(e=>{
+  e.forEach(i=>{if(i.isIntersecting){i.target.classList.add('visible');obs.unobserve(i.target);}});
+},{threshold:.08});
+document.querySelectorAll('.reveal').forEach(el=>obs.observe(el));
+</script>
+</body>
+</html>
